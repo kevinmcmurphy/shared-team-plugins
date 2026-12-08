@@ -68,7 +68,8 @@ In Gemini web, go to **Settings → Gems → New Gem**. Name it, paste the Markd
 ### GitHub Copilot CLI and VS Code
 
 ```sh
-copilot plugin install kevinmcmurphy/shared-team-plugins
+copilot plugin marketplace add kevinmcmurphy/shared-team-plugins
+copilot plugin install team-prompts@team-tools
 copilot plugin list
 ```
 
