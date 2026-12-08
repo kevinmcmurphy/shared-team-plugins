@@ -1,0 +1,13 @@
+{
+  "name": "team-tools",
+  "owner": {
+    "name": "Kevin McMurphy"
+  },
+  "plugins": [
+    {
+      "name": "team-prompts",
+      "source": "./"
+    }
+  ],
+  "description": "Reusable team workflows from Worth Your Attention."
+}

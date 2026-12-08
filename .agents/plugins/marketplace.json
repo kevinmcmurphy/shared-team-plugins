@@ -1,0 +1,12 @@
+{
+  "name": "team-tools",
+  "interface": { "displayName": "Team Tools" },
+  "plugins": [
+    {
+      "name": "team-prompts",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

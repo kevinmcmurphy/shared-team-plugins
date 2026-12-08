@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "team-prompts",
+  "version": "0.1.0",
+  "description": "Turn notes into a weekly status update or an actionable meeting recap.",
+  "license": "MIT",
+  "author": {
+    "name": "Kevin McMurphy"
+  }
+}
