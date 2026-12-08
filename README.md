@@ -1,6 +1,6 @@
 # Shared Team Plugins
 
-A working starter from Kevin McMurphy’s *Worth Your Attention*. Keep your team’s repeatable AI instructions in Git, then install the same skills in the tools people already use. The two examples turn supplied notes into a weekly status update or a meeting recap. They produce drafts in chat and need no keys, external integrations, or scripts.
+A working starter from Kevin McMurphy’s [*Worth Your Attention*](https://kevinmcmurphy.email). Keep your team’s repeatable AI instructions in Git, then install the same skills in the tools people already use. The two examples turn supplied notes into a weekly status update or a meeting recap. They produce drafts in chat and need no keys, external integrations, or scripts.
 
 ## Try the demo
 
