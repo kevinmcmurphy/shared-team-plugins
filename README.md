@@ -96,4 +96,10 @@ For a chat app without a skill importer, paste the instructions after the YAML h
 3. If you rename the plugin, update its name in all four manifests and both catalog entries. Give your catalogs distinct names when you run them alongside this demo. Update the marketplace and install commands you hand to your team.
 4. When you ship a change, bump the version in the manifests and have teammates update or reinstall using their host’s documented workflow. Check one known input after loading it. [Sharing and updates in Claude Code](https://code.claude.com/docs/en/plugins/host-marketplace#keep-users-up-to-date)
 
+### Build with your coding agent
+
+Give your coding agent this prompt to turn one team workflow into a skill:
+
+> Use https://github.com/kevinmcmurphy/shared-team-plugins as a starter. Ask me for one workflow my team repeats, the notes or files it uses, and an example of a good result. Turn it into a skill in a local copy of the starter. Reuse the existing plugin and marketplace JSON, changing only what’s needed. Validate it in Claude Code, test the skill with sample input, and show me the files you changed. Keep the copy local until I’m ready to share it.
+
 `skills/` is the source of truth. The other files tell each host where to find those same skills. Keep client notes, credentials, and private examples out of anything you publish. [Agent Skills specification](https://agentskills.io/specification) · [MIT license](LICENSE)
